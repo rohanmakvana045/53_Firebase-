@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.firebasechatapp-debug-40:/layout_activity_chat.xml.flat",
+        "source": "com.example.firebasechatapp-main-42:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.example.firebasechatapp-debug-40:/layout_activity_login.xml.flat",
+        "source": "com.example.firebasechatapp-main-42:/layout/activity_login.xml"
+    }
+]
